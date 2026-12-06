@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See and control your KDE Plasma desktop in the Meta Quest browser with OspreyVR.">
+  <meta name="theme-color" content="#0b0e0d">
+  <title>OspreyVR · Your Plasma desktop in VR</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./">
+        <img src="assets/mark.svg" width="42" height="25" alt="">
+        OspreyVR
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#setup">Setup</a>
+        <a href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="platform">KDE Plasma <span aria-hidden="true">/</span> Meta Quest</p>
+          <h1 id="headline">Your Plasma<br>desktop <em>in VR.</em></h1>
+          <p class="intro">See and control your Linux desktop in the Meta Quest browser. Arrange your monitors around you and work over your local network.</p>
+          <div class="actions">
+            <a class="button primary" href="#download">Download status</a>
+            <a class="button outline" href="#setup">See how it works</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/campaign.webp" alt="" width="1536" height="1024" fetchpriority="high">
+          <figcaption>Concept illustration</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap setup" id="setup" aria-labelledby="setup-title">
+      <div>
+        <h2 id="setup-title">From Plasma to Quest</h2>
+        <ol class="steps">
+          <li><strong>Open OspreyVR on the desktop.</strong><span>Choose the monitors, keyboard, and pointer to share in the Plasma dialog.</span></li>
+          <li><strong>Connect from the Quest browser.</strong><span>Join the same local network, then open the link shown in the desktop window.</span></li>
+          <li><strong>Arrange your monitors in VR.</strong><span>Choose a side-by-side, stacked, or curved layout. Grab and resize screens with your controllers.</span></li>
+        </ol>
+      </div>
+      <figure class="screenshot">
+        <img src="assets/pairing.png" width="880" height="760" loading="lazy" alt="OspreyVR browser page with a desktop pairing code field and video settings">
+        <figcaption>OspreyVR pairing screen</figcaption>
+      </figure>
+    </section>
+
+    <section class="download section" id="download" aria-labelledby="download-title">
+      <div class="wrap download-inner">
+        <div>
+          <h2 id="download-title">Download OspreyVR</h2>
+          <p>The public Linux package is pending.</p>
+        </div>
+        <div class="requirements">
+          <h3>What you’ll need</h3>
+          <ul>
+            <li>Linux x86-64 with KDE Plasma, its desktop portal, PipeWire, and GStreamer</li>
+            <li>Python 3.12 or newer with PySide6 for the Plasma window</li>
+            <li>Meta Quest on the same local network as the desktop</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>OspreyVR is a project by <a href="https://www.akitalabs.ca">Akita Labs Inc.</a></p>
+    <a href="mailto:info@akitaengineering.com?subject=OspreyVR">Contact</a>
+  </footer>
+</body>
+</html>
