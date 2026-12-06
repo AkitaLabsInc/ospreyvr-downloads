@@ -1,0 +1,33 @@
+OspreyVR AppImage third-party components
+
+This AppImage uses Qt, PySide6 and Shiboken 6.12.1 under the LGPLv3.
+Corresponding library source archives are available at these URLs.
+
+qtbase-everywhere-src-6.12.1.tar.xz
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz
+qtsvg-everywhere-src-6.12.1.tar.xz
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz
+pyside-setup-everywhere-src-6.12.1.tar.xz
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/pyside-setup-everywhere-src-6.12.1.tar.xz
+
+To replace Qt or PySide6, run the AppImage with --appimage-extract. Replace the
+compatible shared libraries in squashfs-root/usr/lib/ospreyvr/python/lib/
+python3.12/site-packages/PySide6, its Qt/lib subdirectory, or shiboken6 as
+applicable. Replace matching Qt plugins in PySide6/Qt/plugins if necessary.
+Run squashfs-root/AppRun to use the modified libraries.
+
+CPython 3.12.16 comes from Python Build Standalone release 20261201.
+CPython and bundled dependency licenses are in usr/lib/ospreyvr/python/licenses.
+https://github.com/astral-sh/python-build-standalone/releases/tag/20261201
+
+Qt's bundled ICU 73.2 license is in usr/share/doc/ospreyvr/upstream-notices/ICU-73.2.txt.
+https://github.com/unicode-org/icu/tree/release-73-2
+
+The AppImage runtime comes from AppImage/type2-runtime at fedfad51acc2860b2916a1eef32ba4a500ff31ef.
+The upstream source and build instructions include the statically linked runtime
+dependencies. An updated runtime can wrap the extracted AppDir by running
+appimagetool --runtime-file runtime-x86_64 squashfs-root OspreyVR.AppImage.
+https://github.com/AppImage/type2-runtime/tree/fedfad51acc2860b2916a1eef32ba4a500ff31ef
+
+The AppImage contains component notices in usr/share/doc/ospreyvr/upstream-notices
+and Rust dependency notices in usr/share/doc/ospreyvr/THIRD-PARTY-NOTICES.txt.
