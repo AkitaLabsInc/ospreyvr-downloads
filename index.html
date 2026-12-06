@@ -32,7 +32,7 @@
           <h1 id="headline">Your Plasma<br>desktop <em>in VR.</em></h1>
           <p class="intro">See and control your Linux desktop in the Meta Quest browser. Arrange your monitors around you and work over your local network.</p>
           <div class="actions">
-            <a class="button primary" href="#download">Download status</a>
+            <a class="button primary" href="#download">Download for Linux</a>
             <a class="button outline" href="#setup">See how it works</a>
           </div>
         </div>
@@ -62,12 +62,20 @@
       <div class="wrap download-inner">
         <div>
           <h2 id="download-title">Download OspreyVR</h2>
-          <p>The public Linux package is pending.</p>
+          <p>Version 0.1.0 · Linux x86-64 · GPL-3.0-only</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/AkitaLabsInc/ospreyvr-downloads/releases/download/v0.1.0/ospreyvr-0.1.0-linux-x86_64.tar.gz">Download Linux x86-64 (.tar.gz)</a>
+          </div>
+          <div class="download-links">
+            <a href="https://github.com/AkitaLabsInc/ospreyvr-downloads/releases/download/v0.1.0/ospreyvr-0.1.0-linux-x86_64.tar.gz.sha256">SHA-256 checksum</a>
+            <a href="https://github.com/AkitaLabsInc/ospreyvr-downloads/releases/download/v0.1.0/ospreyvr-0.1.0-source.tar.gz">Source archive</a>
+          </div>
+          <p class="install-note">Extract the archive on your Plasma desktop and run <code>./install.sh</code> from the extracted folder.</p>
         </div>
         <div class="requirements">
           <h3>What you’ll need</h3>
           <ul>
-            <li>Linux x86-64 with KDE Plasma, its desktop portal, PipeWire, and GStreamer</li>
+            <li>Linux x86-64 with KDE Plasma, its desktop portal, PipeWire, iproute2, and GStreamer with an H.264 encoder</li>
             <li>Python 3.12 or newer with PySide6 for the Plasma window</li>
             <li>Meta Quest on the same local network as the desktop</li>
           </ul>
